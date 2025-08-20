@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Soil Farming Agent</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="module" defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html" aria-label="Go to homepage">
+        <img src="images/logo.png" alt="Soil & Crop logo" />
+        SoilFarmingAgent
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="soil.html">Soil Details</a></li>
+        <li><a href="distributor.html">Distributors</a></li>
+        <li id="adminLinkWrap" class="hide"><a href="admin.html">Admin</a></li>
+        <li id="authLinks">
+          <a href="login.html">Login</a>
+          <a class="btn btn-small" href="signup.html">Sign Up</a>
+        </li>
+        <li id="logoutWrap" class="hide">
+          <button id="logoutBtn" class="btn btn-small btn-ghost">Logout</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero small-hero">
+      <h1>Admin Dashboard</h1>
+      <p>Post soil and distributor details. Only admins can write.</p>
+      <div class="hero-actions">
+        <a class="btn" href="post-soil.html">Post Soil Details</a>
+        <a class="btn btn-outline" href="post-distributor.html">Post Distributor Details</a>
+      </div>
+      <p class="muted">Admin email for demo: <code>admin@portal.local</code></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Soil Farming Agent Portal</h4>
+        <p>Find which crops thrive in which soils.</p>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="soil.html">Soil Details</a></li>
+          <li><a href="distributor.html">Distributors</a></li>
+          <li><a href="admin.html">Admin</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Admin Demo</h5>
+        <p>Sign up with <code>admin@portal.local</code> to use use password adminadmin if asked in this demo.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 Soil Farming Agent. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
