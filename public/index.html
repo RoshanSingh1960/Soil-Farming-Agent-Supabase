@@ -39,7 +39,7 @@
     <h1>Empowering Farmers with Soil Intelligence</h1>
     <p>Discover the best soil types for your crops and connect with trusted distributors effortlessly.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="signup.html">Get Started</a>
+      <a id="getStartedBtn" class="btn btn-primary" href="signup.html">Get Started</a>
       <a class="btn btn-outline" href="soil.html">Explore Soils</a>
     </div>
   </div>
@@ -95,5 +95,28 @@
       © 2025 Soil Farming Agent. All rights reserved.
     </div>
   </footer>
+
+<script type="module">
+  import { supabase } from "./js/supabase.js";
+
+  async function updateGetStartedBtn() {
+    const { data: { user } } = await supabase.auth.getUser();
+    const btn = document.getElementById("getStartedBtn");
+
+    if (!btn) return;
+
+    if (user) {
+      // Logged in it'll show Distributors
+      btn.textContent = "Distributors";
+      btn.setAttribute("href", "distributor.html");
+    } else {
+      // Logged out it'll show Get Started (Sign Up)
+      btn.textContent = "Get Started";
+      btn.setAttribute("href", "signup.html");
+    }
+  }
+
+  updateGetStartedBtn();
+</script>
 </body>
 </html>
