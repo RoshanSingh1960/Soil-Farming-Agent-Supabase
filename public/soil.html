@@ -64,5 +64,20 @@
       © 2025 Soil Farming Agent. All rights reserved.
     </div>
   </footer>
+<script type="module">
+    import { supabase } from "./js/supabase.js";
+
+    async function checkAuth() {
+      const { data: { user } } = await supabase.auth.getUser();
+      if (!user) {
+        alert("Please sign in first!");
+        window.location.href = "login.html";
+      }
+    }
+
+    checkAuth();
+  </script>
+
+  <script type="module" src="js/soil.js"></script>
 </body>
 </html>
